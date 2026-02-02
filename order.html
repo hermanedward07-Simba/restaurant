@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shakilah Fast Food | Order</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#0f0f0f;
+      color:#fff;
+    }
+
+    /* NAVBAR */
+    nav{
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      padding:20px 10%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      background:rgba(0,0,0,0.7);
+      backdrop-filter:blur(10px);
+      z-index:1000;
+    }
+
+    nav h2{
+      color:#ffb703;
+      font-size:1.8rem;
+    }
+
+    nav a{
+      color:#fff;
+      text-decoration:none;
+      margin-left:25px;
+      font-weight:500;
+    }
+
+    nav a:hover{
+      color:#ffb703;
+    }
+
+    /* PAGE HEADER */
+    .page-header{
+      padding:140px 10% 40px;
+      text-align:center;
+    }
+
+    .page-header h1{
+      color:#ffb703;
+      font-size:3rem;
+      margin-bottom:10px;
+    }
+
+    .page-header p{
+      color:#ccc;
+    }
+
+    /* ORDER FORM */
+    .order-section{
+      padding:20px 10% 80px;
+      display:flex;
+      justify-content:center;
+    }
+
+    form{
+      width:100%;
+      max-width:500px;
+      background:#1a1a1a;
+      padding:30px;
+      border-radius:20px;
+    }
+
+    form label{
+      font-size:0.9rem;
+      color:#ccc;
+    }
+
+    form input,
+    form select,
+    form textarea{
+      width:100%;
+      padding:12px;
+      margin:8px 0 20px;
+      border:none;
+      border-radius:10px;
+      outline:none;
+      background:#0f0f0f;
+      color:#fff;
+    }
+
+    form textarea{
+      resize:none;
+    }
+
+    .btn{
+      width:100%;
+      padding:14px;
+      background:#ffb703;
+      color:#000;
+      border:none;
+      border-radius:30px;
+      font-weight:600;
+      font-size:1rem;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#ffd166;
+    }
+
+    /* FOOTER */
+    footer{
+      background:#000;
+      padding:25px;
+      text-align:center;
+      color:#aaa;
+    }
+
+    @media(max-width:768px){
+      .page-header h1{
+        font-size:2.4rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <h2>Shakilah</h2>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="order.html">Order</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <div class="page-header">
+    <h1>Place Your Order</h1>
+    <p>Order your favorite meal online easily</p>
+  </div>
+
+  <!-- ORDER FORM -->
+  <section class="order-section">
+    <form onsubmit="sendWhatsAppOrder(); return false;">
+  <label>Full Name</label>
+  <input type="text" id="name" required>
+
+  <label>Phone Number</label>
+  <input type="tel" id="phone" required>
+
+  <label>Select Food</label>
+  <select id="food" required>
+    <option value="">-- Choose a meal --</option>
+    <option>Burger Deluxe</option>
+    <option>Fried Chicken</option>
+    <option>Pizza Special</option>
+    <option>Chips & Sausage</option>
+  </select>
+
+  <label>Quantity</label>
+  <input type="number" id="qty" min="1" required>
+
+  <label>Location</label>
+  <input type="text" id="location" required>
+
+  <label>Additional Notes</label>
+  <textarea id="notes" rows="3"></textarea>
+
+  <button class="btn" type="submit">Order via WhatsApp</button>
+</form>
+  </section>
+
+<script src="order.js"></script>
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Shakilah Fast Food | All Rights Reserved
+  </footer>
+
+</body>
+</html>

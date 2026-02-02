@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shakilah Fast Food | Menu</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#0f0f0f;
+      color:#fff;
+    }
+
+    /* NAVBAR */
+    nav{
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      padding:20px 10%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      background:rgba(0,0,0,0.7);
+      backdrop-filter:blur(10px);
+      z-index:1000;
+    }
+
+    nav h2{
+      color:#ffb703;
+      font-size:1.8rem;
+    }
+
+    nav a{
+      color:#fff;
+      text-decoration:none;
+      margin-left:25px;
+      font-weight:500;
+    }
+
+    nav a:hover{
+      color:#ffb703;
+    }
+
+    /* PAGE HEADER */
+    .page-header{
+      padding:140px 10% 60px;
+      text-align:center;
+    }
+
+    .page-header h1{
+      color:#ffb703;
+      font-size:3rem;
+      margin-bottom:10px;
+    }
+
+    .page-header p{
+      color:#ccc;
+    }
+
+    /* MENU GRID */
+    .menu{
+      padding:40px 10% 80px;
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .menu-card{
+      background:#1a1a1a;
+      border-radius:20px;
+      overflow:hidden;
+      transition:0.3s;
+    }
+
+    .menu-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .menu-card img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .menu-content{
+      padding:20px;
+    }
+
+    .menu-content h3{
+      color:#ffb703;
+      margin-bottom:5px;
+    }
+
+    .menu-content p{
+      font-size:0.9rem;
+      color:#ccc;
+      margin-bottom:10px;
+    }
+
+    .price{
+      font-weight:600;
+      color:#fff;
+    }
+
+    .time{
+      font-size:0.85rem;
+      color:#aaa;
+      margin-top:5px;
+    }
+
+    .order-btn{
+      display:inline-block;
+      margin-top:15px;
+      padding:10px 20px;
+      background:#ffb703;
+      color:#000;
+      text-decoration:none;
+      border-radius:25px;
+      font-weight:600;
+      font-size:0.9rem;
+    }
+
+    .order-btn:hover{
+      background:#ffd166;
+    }
+
+    /* FOOTER */
+    footer{
+      background:#000;
+      padding:25px;
+      text-align:center;
+      color:#aaa;
+    }
+
+    @media(max-width:768px){
+      .page-header h1{
+        font-size:2.3rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <h2>Shakilah</h2>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="order.html">Order</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <div class="page-header">
+    <h1>Our Menu</h1>
+    <p>Delicious meals prepared with premium ingredients</p>
+  </div>
+
+  <!-- MENU ITEMS -->
+  <div class="menu">
+
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="Burger">
+      <div class="menu-content">
+        <h3>Burger Deluxe</h3>
+        <p>Juicy beef burger with fresh toppings and special sauce.</p>
+        <div class="price">TZS 7,000</div>
+        <div class="time">Available: 10:00 AM – 10:00 PM</div>
+        <a href="order.html" class="order-btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Fried Chicken">
+      <div class="menu-content">
+        <h3>Fried Chicken</h3>
+        <p>Crispy golden chicken seasoned with our secret spices.</p>
+        <div class="price">TZS 8,000</div>
+        <div class="time">Available: 10:00 AM – 10:00 PM</div>
+        <a href="order.html" class="order-btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe" alt="Pizza">
+      <div class="menu-content">
+        <h3>Pizza Special</h3>
+        <p>Hot, cheesy pizza baked to perfection.</p>
+        <div class="price">TZS 12,000</div>
+        <div class="time">Available: 11:00 AM – 11:00 PM</div>
+        <a href="order.html" class="order-btn">Order Now</a>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90" alt="Chips">
+      <div class="menu-content">
+        <h3>Chips & Sausage</h3>
+        <p>Golden fries served with tasty sausage.</p>
+        <div class="price">TZS 5,000</div>
+        <div class="time">Available: 9:00 AM – 10:00 PM</div>
+        <a href="order.html" class="order-btn">Order Now</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Shakilah Fast Food | All Rights Reserved
+  </footer>
+
+</body>
+</html>
